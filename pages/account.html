@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>My Account | Rosera</title>
+    <meta name="description" content="Orders and profile.">
+    <link rel="icon" href="../assets/images/favicon.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+    <link rel="stylesheet" href="../assets/css/style.css">
+  </head>
+  <body class="bg-paper font-sans text-body antialiased">
+    <div class="bg-blush-dark px-4 py-2 text-center text-sm text-ink">
+      Free shipping on orders over $150. <a href="shop.html" class="font-medium underline">Shop now</a></div>
+    <header class="sticky top-0 z-40 border-b border-blush-dark bg-paper">
+      <div class="mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8 flex items-center justify-between gap-3 py-4">
+        <a href="../index.html" class="flex items-center gap-2 font-serif text-3xl font-bold text-ink"><svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" class="size-7 text-rose shrink-0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path d="M6 3h12l4 6-10 13L2 9Z"></path><path d="M11 3 8 9l4 13 4-13-3-6"></path><path d="M2 9h20"></path></svg>Rosera</a>
+        <nav class="hidden items-center gap-8 lg:flex" aria-label="Main">
+          <a href="../index.html" class="py-2 text-sm font-medium uppercase tracking-widest transition hover:text-rose text-ink">Home</a><a href="shop.html" class="py-2 text-sm font-medium uppercase tracking-widest transition hover:text-rose text-ink">Shop</a><a href="collections.html" class="py-2 text-sm font-medium uppercase tracking-widest transition hover:text-rose text-ink">Collections</a><a href="about.html" class="py-2 text-sm font-medium uppercase tracking-widest transition hover:text-rose text-ink">About</a><a href="blog.html" class="py-2 text-sm font-medium uppercase tracking-widest transition hover:text-rose text-ink">Blog</a><a href="contact.html" class="py-2 text-sm font-medium uppercase tracking-widest transition hover:text-rose text-ink">Contact</a></nav>
+        <div class="flex items-center">
+          <a href="wishlist.html" class="relative grid size-10 place-items-center text-ink hover:text-rose" aria-label="Wishlist" title="Wishlist"><svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" class="size-5 shrink-0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"></path></svg><span data-wish-count class="absolute end-0 top-0 hidden min-w-5 rounded-full bg-rose px-1 text-center text-xs text-white">0</span></a><a href="account.html" class="relative grid size-10 place-items-center text-ink hover:text-rose" aria-label="My account" title="My account"><svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" class="size-5 shrink-0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg></a><a href="cart.html" class="relative grid size-10 place-items-center text-ink hover:text-rose" aria-label="Cart" title="Cart"><svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" class="size-5 shrink-0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><circle cx="8" cy="21" r="1"></circle><circle cx="19" cy="21" r="1"></circle><path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12"></path></svg><span data-cart-count class="absolute end-0 top-0 hidden min-w-5 rounded-full bg-rose px-1 text-center text-xs text-white">0</span></a> <button type="button" class="grid size-10 place-items-center text-ink lg:hidden" aria-haspopup="dialog" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu" data-hs-overlay="#mobile-menu"><svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" class="size-6 shrink-0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><line x1="4" x2="20" y1="12" y2="12"></line><line x1="4" x2="20" y1="6" y2="6"></line><line x1="4" x2="20" y1="18" y2="18"></line></svg></button></div>
+      </div>
+    </header>
+    <div id="mobile-menu" class="hs-overlay fixed inset-y-0 end-0 z-80 hidden w-72 max-w-full translate-x-full transform overflow-y-auto bg-paper p-6 shadow-2xl transition-all duration-300 [--auto-close:lg] hs-overlay-open:translate-x-0 lg:hidden" role="dialog" tabindex="-1" aria-label="Menu">
+      <div class="flex items-center justify-between">
+        <a href="../index.html" class="flex items-center gap-2 font-serif text-3xl font-bold text-ink"><svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" class="size-7 text-rose shrink-0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path d="M6 3h12l4 6-10 13L2 9Z"></path><path d="M11 3 8 9l4 13 4-13-3-6"></path><path d="M2 9h20"></path></svg>Rosera</a><button type="button" class="p-2 text-ink" aria-label="Close menu" data-hs-overlay="#mobile-menu"><svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" class="size-5 shrink-0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path d="M18 6 6 18"></path><path d="m6 6 12 12"></path></svg></button></div>
+      <nav class="mt-8 flex flex-col divide-y divide-blush-dark" aria-label="Mobile">
+        <a href="../index.html" class="py-4 text-sm font-medium uppercase tracking-widest transition hover:text-rose text-ink">Home</a><a href="shop.html" class="py-4 text-sm font-medium uppercase tracking-widest transition hover:text-rose text-ink">Shop</a><a href="collections.html" class="py-4 text-sm font-medium uppercase tracking-widest transition hover:text-rose text-ink">Collections</a><a href="about.html" class="py-4 text-sm font-medium uppercase tracking-widest transition hover:text-rose text-ink">About</a><a href="blog.html" class="py-4 text-sm font-medium uppercase tracking-widest transition hover:text-rose text-ink">Blog</a><a href="contact.html" class="py-4 text-sm font-medium uppercase tracking-widest transition hover:text-rose text-ink">Contact</a></nav>
+      <div class="mt-8 grid gap-3">
+        <a href="login.html" class="inline-flex items-center justify-center gap-2 rounded-md px-7 py-3 text-sm font-medium uppercase tracking-widest transition focus:outline-hidden focus:ring-2 focus:ring-rose focus:ring-offset-2 bg-rose text-white hover:bg-rose-dark">Log in</a><a href="register.html" class="inline-flex items-center justify-center gap-2 rounded-md px-7 py-3 text-sm font-medium uppercase tracking-widest transition focus:outline-hidden focus:ring-2 focus:ring-rose focus:ring-offset-2 border border-ink/20 text-ink hover:border-rose hover:text-rose">Register</a></div>
+    </div>
+    <main>
+      <section class="relative overflow-hidden bg-blush py-12 lg:py-16">
+        <div class="absolute inset-y-0 end-0 w-2/3 opacity-40 sm:w-1/2 sm:opacity-100" aria-hidden="true">
+          <img src="https://images.unsplash.com/photo-1616121341778-0dd435d03d23?auto=format&amp;fit=crop&amp;w=1000&amp;h=500&amp;q=80" alt="" class="size-full object-cover">
+          <div class="absolute inset-0 bg-linear-to-r from-blush via-blush/40 to-transparent"></div>
+        </div>
+        <div class="mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8 relative">
+          <div class="max-w-xl">
+            <h1 class="font-serif font-semibold text-ink text-4xl sm:text-6xl">My Account</h1>
+            <nav class="mt-3 text-sm" aria-label="Breadcrumb">
+              <a class="hover:text-rose" href="../index.html">Home</a> <span class="mx-2">/</span> <span class="text-rose">My account</span></nav>
+          </div>
+        </div>
+      </section>
+      <section class="py-16 lg:py-24">
+        <div class="mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8">
+          <div class="flex gap-2 overflow-x-auto p-1 sm:justify-center" role="tablist" aria-label="Tabs">
+            <button type="button" id="acc-t0" class="active shrink-0 border-b-2 border-transparent px-4 py-2 font-serif text-xl font-semibold text-ink hs-tab-active:border-rose hs-tab-active:text-rose" aria-selected="true" data-hs-tab="#acc-p0" aria-controls="acc-p0" role="tab">Orders</button><button type="button" id="acc-t1" class="shrink-0 border-b-2 border-transparent px-4 py-2 font-serif text-xl font-semibold text-ink hs-tab-active:border-rose hs-tab-active:text-rose" aria-selected="false" data-hs-tab="#acc-p1" aria-controls="acc-p1" role="tab">Profile</button></div>
+          <div class="mt-10">
+            <div id="acc-p0" class="" role="tabpanel" aria-labelledby="acc-t0">
+              <div class="overflow-x-auto">
+                <table class="w-full min-w-120 text-sm">
+                  <thead class="bg-blush text-ink">
+                    <tr>
+                      <th class="p-4 text-start">Order</th>
+                      <th class="p-4 text-start">Product</th>
+                      <th class="p-4 text-start">Date</th>
+                      <th class="p-4 text-start">Total</th>
+                    </tr>
+                  </thead>
+                  <tbody class="divide-y divide-blush-dark">
+                    <tr>
+                      <td class="p-4">#2041</td>
+                      <td class="p-4">
+                        <a href="product-solitaire-ring.html" class="hover:text-rose">Aurora Solitaire Ring</a></td>
+                      <td class="p-4">12 Nov 2026</td>
+                      <td class="p-4 text-rose">$129</td>
+                    </tr>
+                    <tr>
+                      <td class="p-4">#2018</td>
+                      <td class="p-4">
+                        <a href="product-twist-hoops.html" class="hover:text-rose">Siena Twist Hoops</a></td>
+                      <td class="p-4">27 Oct 2026</td>
+                      <td class="p-4 text-rose">$49</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+            <div id="acc-p1" class="hidden" role="tabpanel" aria-labelledby="acc-t1">
+              <form data-demo class="mx-auto max-w-xl space-y-5">
+                <div>
+                  <label for="name" class="mb-2 block text-sm font-medium text-ink">Full name</label><input id="name" type="text" placeholder="Enter your full name" required class="block w-full rounded-md border border-blush-dark bg-paper px-4 py-3 text-sm text-ink placeholder:text-body/60 focus:border-rose focus:outline-hidden focus:ring-1 focus:ring-rose"></div>
+                <div>
+                  <label for="email" class="mb-2 block text-sm font-medium text-ink">Email</label><input id="email" type="email" placeholder="you@example.com" required class="block w-full rounded-md border border-blush-dark bg-paper px-4 py-3 text-sm text-ink placeholder:text-body/60 focus:border-rose focus:outline-hidden focus:ring-1 focus:ring-rose"></div>
+                <div>
+                  <label for="address" class="mb-2 block text-sm font-medium text-ink">Address</label><input id="address" type="text" placeholder="House, road, area" required class="block w-full rounded-md border border-blush-dark bg-paper px-4 py-3 text-sm text-ink placeholder:text-body/60 focus:border-rose focus:outline-hidden focus:ring-1 focus:ring-rose"></div>
+                <button class="inline-flex items-center justify-center gap-2 rounded-md px-7 py-3 text-sm font-medium uppercase tracking-widest transition focus:outline-hidden focus:ring-2 focus:ring-rose focus:ring-offset-2 bg-rose text-white hover:bg-rose-dark">Save changes</button>
+                <p data-form-note class="hidden text-sm font-medium text-rose" role="status">Changes noted. (Demo form: nothing was sent.)</p>
+              </form>
+            </div>
+          </div>
+          <div class="mt-12 flex flex-wrap justify-center gap-3">
+            <a href="wishlist.html" class="inline-flex items-center justify-center gap-2 rounded-md px-7 py-3 text-sm font-medium uppercase tracking-widest transition focus:outline-hidden focus:ring-2 focus:ring-rose focus:ring-offset-2 border border-ink/20 text-ink hover:border-rose hover:text-rose">My wishlist</a><a href="login.html" class="inline-flex items-center justify-center gap-2 rounded-md px-7 py-3 text-sm font-medium uppercase tracking-widest transition focus:outline-hidden focus:ring-2 focus:ring-rose focus:ring-offset-2 bg-rose text-white hover:bg-rose-dark">Log out</a></div>
+        </div>
+      </section>
+    </main>
+    <footer class="bg-blush">
+      <div class="mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8 grid gap-10 py-16 sm:grid-cols-2 lg:grid-cols-5">
+        <div class="lg:col-span-2">
+          <a href="../index.html" class="flex items-center gap-2 font-serif text-3xl font-bold text-ink"><svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" class="size-7 text-rose shrink-0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path d="M6 3h12l4 6-10 13L2 9Z"></path><path d="M11 3 8 9l4 13 4-13-3-6"></path><path d="M2 9h20"></path></svg>Rosera</a>
+          <p class="mt-4 max-w-sm leading-7">Elegant jewellery for everyday moments and special celebrations.</p>
+          <ul class="mt-5 space-y-2 text-sm">
+            <li class="flex items-center gap-3">
+              <svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" class="size-4 text-rose shrink-0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"></path><circle cx="12" cy="10" r="3"></circle></svg>Your street, your city</li>
+            <li class="flex items-center gap-3">
+              <svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" class="size-4 text-rose shrink-0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>+000 0000 000000</li>
+            <li class="flex items-center gap-3">
+              <svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" class="size-4 text-rose shrink-0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><rect width="20" height="16" x="2" y="4" rx="2"></rect><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path></svg>hello@example.com</li>
+          </ul>
+          <div class="mt-6 flex gap-3">
+            <a href="https://www.facebook.com/" target="_blank" rel="noopener" class="grid size-10 place-items-center rounded-full bg-paper text-ink transition hover:bg-rose hover:text-white" aria-label="Facebook"><svg stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 320 512" class="size-4 shrink-0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path d="M80 299.3V512H196V299.3h86.5l18-97.8H196V166.9c0-51.7 20.3-71.5 72.7-71.5c16.3 0 29.4 .4 37 1.2V7.9C291.4 4 256.4 0 236.2 0C129.3 0 80 50.5 80 159.4v42.1H14v97.8H80z"></path></svg></a><a href="https://www.instagram.com/" target="_blank" rel="noopener" class="grid size-10 place-items-center rounded-full bg-paper text-ink transition hover:bg-rose hover:text-white" aria-label="Instagram"><svg stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 448 512" class="size-4 shrink-0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path d="M224.1 141c-63.6 0-114.9 51.3-114.9 114.9s51.3 114.9 114.9 114.9S339 319.5 339 255.9 287.7 141 224.1 141zm0 189.6c-41.1 0-74.7-33.5-74.7-74.7s33.5-74.7 74.7-74.7 74.7 33.5 74.7 74.7-33.6 74.7-74.7 74.7zm146.4-194.3c0 14.9-12 26.8-26.8 26.8-14.9 0-26.8-12-26.8-26.8s12-26.8 26.8-26.8 26.8 12 26.8 26.8zm76.1 27.2c-1.7-35.9-9.9-67.7-36.2-93.9-26.2-26.2-58-34.4-93.9-36.2-37-2.1-147.9-2.1-184.9 0-35.8 1.7-67.6 9.9-93.9 36.1s-34.4 58-36.2 93.9c-2.1 37-2.1 147.9 0 184.9 1.7 35.9 9.9 67.7 36.2 93.9s58 34.4 93.9 36.2c37 2.1 147.9 2.1 184.9 0 35.9-1.7 67.7-9.9 93.9-36.2 26.2-26.2 34.4-58 36.2-93.9 2.1-37 2.1-147.8 0-184.8zM398.8 388c-7.8 19.6-22.9 34.7-42.6 42.6-29.5 11.7-99.5 9-132.1 9s-102.7 2.6-132.1-9c-19.6-7.8-34.7-22.9-42.6-42.6-11.7-29.5-9-99.5-9-132.1s-2.6-102.7 9-132.1c7.8-19.6 22.9-34.7 42.6-42.6 29.5-11.7 99.5-9 132.1-9s102.7-2.6 132.1 9c19.6 7.8 34.7 22.9 42.6 42.6 11.7 29.5 9 99.5 9 132.1s2.7 102.7-9 132.1z"></path></svg></a><a href="https://www.pinterest.com/" target="_blank" rel="noopener" class="grid size-10 place-items-center rounded-full bg-paper text-ink transition hover:bg-rose hover:text-white" aria-label="Pinterest"><svg stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 384 512" class="size-4 shrink-0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path d="M204 6.5C101.4 6.5 0 74.9 0 185.6 0 256 39.6 296 63.6 296c9.9 0 15.6-27.6 15.6-35.4 0-9.3-23.7-29.1-23.7-67.8 0-80.4 61.2-137.4 140.4-137.4 68.1 0 118.5 38.7 118.5 109.8 0 53.1-21.3 152.7-90.3 152.7-24.9 0-46.2-18-46.2-43.8 0-37.8 26.4-74.4 26.4-113.4 0-66.2-93.9-54.2-93.9 25.8 0 16.8 2.1 35.4 9.6 50.7-13.8 59.4-42 147.9-42 209.1 0 18.9 2.7 37.5 4.5 56.4 3.4 3.8 1.7 3.4 6.9 1.5 50.4-69 48.6-82.5 71.4-172.8 12.3 23.4 44.1 36 69.3 36 106.2 0 153.9-103.5 153.9-196.8C384 71.3 298.2 6.5 204 6.5z"></path></svg></a><a href="https://www.youtube.com/" target="_blank" rel="noopener" class="grid size-10 place-items-center rounded-full bg-paper text-ink transition hover:bg-rose hover:text-white" aria-label="YouTube"><svg stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 576 512" class="size-4 shrink-0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path d="M549.655 124.083c-6.281-23.65-24.787-42.276-48.284-48.597C458.781 64 288 64 288 64S117.22 64 74.629 75.486c-23.497 6.322-42.003 24.947-48.284 48.597-11.412 42.867-11.412 132.305-11.412 132.305s0 89.438 11.412 132.305c6.281 23.65 24.787 41.5 48.284 47.821C117.22 448 288 448 288 448s170.78 0 213.371-11.486c23.497-6.321 42.003-24.171 48.284-47.821 11.412-42.867 11.412-132.305 11.412-132.305s0-89.438-11.412-132.305zm-317.51 213.508V175.185l142.739 81.205-142.739 81.201z"></path></svg></a></div>
+        </div>
+        <div>
+          <h2 class="font-serif font-semibold text-ink text-xl">Shop</h2>
+          <ul class="mt-4 space-y-3 text-sm">
+            <li>
+              <a class="hover:text-rose" href="shop.html?category=rings">Rings</a></li>
+            <li>
+              <a class="hover:text-rose" href="shop.html?category=earrings">Earrings</a></li>
+            <li>
+              <a class="hover:text-rose" href="shop.html?category=necklaces">Necklaces</a></li>
+            <li>
+              <a class="hover:text-rose" href="shop.html?category=bracelets">Bracelets</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2 class="font-serif font-semibold text-ink text-xl">Account</h2>
+          <ul class="mt-4 space-y-3 text-sm">
+            <li>
+              <a class="hover:text-rose" href="account.html">My account</a></li>
+            <li>
+              <a class="hover:text-rose" href="wishlist.html">Wishlist</a></li>
+            <li>
+              <a class="hover:text-rose" href="cart.html">Cart</a></li>
+            <li>
+              <a class="hover:text-rose" href="checkout.html">Checkout</a></li>
+            <li>
+              <a class="hover:text-rose" href="login.html">Log in</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2 class="font-serif font-semibold text-ink text-xl">Information</h2>
+          <ul class="mt-4 space-y-3 text-sm">
+            <li>
+              <a class="hover:text-rose" href="about.html">About us</a></li>
+            <li>
+              <a class="hover:text-rose" href="faq.html">FAQ</a></li>
+            <li>
+              <a class="hover:text-rose" href="contact.html">Contact</a></li>
+            <li>
+              <a class="hover:text-rose" href="terms.html">Terms</a></li>
+            <li>
+              <a class="hover:text-rose" href="privacy.html">Privacy</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="border-t border-blush-dark">
+        <div class="mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8 flex flex-col items-center justify-between gap-2 py-6 text-center text-sm sm:flex-row">
+          <p>
+            &copy; <span data-year>2026</span> Rosera. All rights reserved.</p>
+          <p>
+            Designed and developed by <span class="font-semibold text-rose">WT GENIOUS</span></p>
+        </div>
+      </div>
+    </footer>
+    <button id="back-to-top" type="button" class="fixed bottom-5 end-5 z-30 hidden rounded-full bg-rose p-3 text-white shadow-lg" aria-label="Back to top"><svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" class="size-5 shrink-0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path d="m5 12 7-7 7 7"></path><path d="M12 19V5"></path></svg></button>
+    <script src="https://cdn.jsdelivr.net/npm/preline@3.2.3/dist/preline.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="../assets/js/main.js"></script>
+  </body>
+</html>
